@@ -1,0 +1,20 @@
+config,parameter,value
+main,N,1000000.0
+main,R0,1.5
+main,n_i,3
+main,seed,100.0
+main,n_d,2
+main,rho,0.3
+main,m,10.0
+main,pi_max,75000.0
+main,s0,0.0
+main,T,60
+main,c_s,100.0
+main,c_h,1.0
+main,c_T,100.0
+main,w_avg,7
+main,Y,5
+main,tol,1.0
+main,check_k,True
+main,beta,0.5
+main,k = n_i - n_d,1

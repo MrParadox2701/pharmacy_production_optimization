@@ -1,0 +1,5 @@
+n_i,n_d,k,regime,trigger,unmet_dose_days_over_Nm,peak_shortage_pct_of_peak_requirement
+3,3,0,k=0 (trigger = infection event),real-time infection inflow F_t,0.00210,0.29
+3,4,-1,k<0 (trigger precedes infection),real-time infection inflow F_t,0.18183,100.29
+4,4,0,k=0 (trigger = infection event),real-time infection inflow F_t,0.00264,0.37
+4,5,-1,k<0 (trigger precedes infection),real-time infection inflow F_t,0.18132,100.37

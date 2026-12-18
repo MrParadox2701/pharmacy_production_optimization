@@ -1,0 +1,6 @@
+terminal treatment,H0_zero_shortage_horizon,H_min_formula
+c_T = 0,20,19
+c_T = 1,20,19
+c_T = 100 (paper),19,19
+c_T = 10000,19,19
+hard E(H) >= 0,22,19

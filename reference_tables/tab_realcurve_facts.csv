@@ -1,0 +1,8 @@
+quantity,value
+evaluation seasons,"2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26"
+n seasons,11
+adaptive (re-fitted) has less unmet demand than naive in,8 of 11 seasons
+median naive / adaptive unmet at cap 0.85 (dose-days/Nm),0.749 / 0.301
+"fitted R0 = beta*n_i over the included seasons: min, median, max","1.05, 1.08, 1.17"
+hindsight plan: seasons with zero stockout days (cap 0.85),11
+data,CDC ILINet national wILI via Delphi Epidata (finalised values); no positivity weighting

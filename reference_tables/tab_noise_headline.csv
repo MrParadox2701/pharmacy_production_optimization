@@ -1,0 +1,17 @@
+delay,noise,R0,pct_runs_no_stockout_adaptive_buffered,pct_runs_no_stockout_reactive_tuned,pct_less_stock_adaptive_vs_reactive
+fixed,high,1.3,82,100,72
+fixed,high,1.5,70,100,66
+fixed,high,1.7,78,70,38
+fixed,high,1.9,68,48,34
+fixed,low,1.3,45,100,90
+fixed,low,1.5,85,100,84
+fixed,low,1.7,72,75,64
+fixed,low,1.9,52,48,61
+narrow,high,1.3,78,100,56
+narrow,high,1.5,80,95,49
+narrow,high,1.7,72,45,30
+narrow,high,1.9,72,38,31
+narrow,low,1.3,28,100,95
+narrow,low,1.5,50,100,88
+narrow,low,1.7,72,68,76
+narrow,low,1.9,50,48,70

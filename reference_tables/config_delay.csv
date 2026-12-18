@@ -1,0 +1,6 @@
+parameter,value
+source,"Biggerstaff et al., J Infect Dis 210(4):535-544 (2014), Table 4: <=2 d 34.6%, 3-7 d 47.4%, >7 d 18.0%"
+assumption: within-bin allocation,"uniform on onset-to-care days {0,1,2}, {3..7}, {8..14}"
+assumption: incubation,"fixed 2 days (average 2, range 1-4; Carrat et al., Am J Epidemiol 2008)"
+assumption: transmission chain,"3 infectious stages, beta = R0/3, R0 = 1.5 (unchanged)"
+T,100

@@ -1,0 +1,43 @@
+quantity,value
+R0=1.3: naive eps=-20% first stockout day,18
+R0=1.5: naive eps=-20% first stockout day,15
+R0=1.7: naive eps=-20% first stockout day,13
+R0=1.9: naive eps=-20% first stockout day,12
+R0=1.5 exact-plan s_a,25
+R0=1.5 u*,41
+R0=1.5 reactive first ceiling day,33
+R0=1.5 reactive ceiling days,18
+R0=1.5 reactive min E/(Nm),-0.0254
+R0=1.5 reactive min E day,44
+R0=1.5 exact-plan first ceiling day,26
+R0=1.5: reactive E bottoms on day,44
+R0=1.5: u*+n_d+1,44
+R0=1.5: reactive first ceiling day,33
+R0=1.7: reactive E bottoms on day,38
+R0=1.7: u*+n_d+1,38
+R0=1.7: reactive first ceiling day,25
+R0=1.9: reactive E bottoms on day,33
+R0=1.9: u*+n_d+1,33
+R0=1.9: reactive first ceiling day,21
+R0=1.5 naive eps=-20% production peak day,68
+R0=1.5 true requirement peak day,37
+R0=1.5 naive eps=-20% peak lateness (days),31
+R0=1.5 naive eps=+20% peak net inv / planned peak (excess above s0),8.85
+R0=1.9 adaptive(eps=-20%) cumulative production through day 4,1394
+R0=1.9 exact plan cumulative production through day 4,258867
+R0=1.9 forgone production,257473
+R0=1.9 adaptive(eps=-20%) peak shortage (units),252473
+R0=1.9 exact s_a,1
+R0=1.9 cumulative production first 60 days adaptive(-20%) - exact,0.0
+R0=1.7 exact excess,0.9266
+R0=1.7 adaptive +10% / +20% excess,1.0566 / 1.3174
+R0=1.7 peak excess exact / adaptive+20%,0.06613 / 0.06613
+max |beta_hat_final - beta| over 16 adaptive runs,0.00e+00
+adaptive runs with zero stockout days (of 16),14
+R0=1.9 reactive unmet / adaptive worst unmet,12.9
+R0=1.9 reactive mean delay,8.31
+R0=1.9 adaptive worst mean delay,0.64
+R0=1.9 adaptive worst dJ,14.74
+"R0=1.5 eps=-20%: d_so (naive) / s_a / t*=min(s_a, d_so-(n_d+1))",15 / 25 / 12
+"R0=1.7 eps=-20%: d_so (naive) / s_a / t*=min(s_a, d_so-(n_d+1))",13 / 10 / 10
+"R0=1.9 eps=-20%: d_so (naive) / s_a / t*=min(s_a, d_so-(n_d+1))",12 / 1 / 1

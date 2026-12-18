@@ -1,0 +1,10 @@
+delay_variant,mean_delay_days,rounded_mean_used_by_fixed_rule,rule,unmet_dose_days_over_Nm,peak_shortage_pct_of_peak_requirement,excess_dose_days_over_Nm,pct_demand_earlier_than_stage1_trigger,pct_demand_earlier_than_real_time_trigger
+fixed (paper),3.00,3,fixed rule (mean-matched),0.00000,0.00,0.00000,0.0,0.0
+fixed (paper),3.00,3,"delay-aware, stage-1 trigger",0.00000,0.00,0.00000,0.0,0.0
+fixed (paper),3.00,3,"delay-aware, real-time infection signal",0.00000,0.00,0.00000,0.0,0.0
+narrow (mean 3),3.00,3,fixed rule (mean-matched),0.00255,2.08,0.00255,25.0,0.0
+narrow (mean 3),3.00,3,"delay-aware, stage-1 trigger",0.04496,25.00,0.00000,25.0,0.0
+narrow (mean 3),3.00,3,"delay-aware, real-time infection signal",0.00073,0.07,0.00000,25.0,0.0
+literature,6.70,7,fixed rule (mean-matched),0.09953,73.58,0.04486,11.5,0.0
+literature,6.70,7,"delay-aware, stage-1 trigger",0.02074,11.53,0.00000,11.5,0.0
+literature,6.70,7,"delay-aware, real-time infection signal",0.00034,0.03,0.00000,11.5,0.0

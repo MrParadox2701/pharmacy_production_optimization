@@ -1,0 +1,23 @@
+quantity,value
+H0,21
+days with |pi_MPC - pi_BF| > 1 unit,0 25 42
+deviations (units),495.0 -406.3 406.3
+max |deviation| elsewhere,0.001
+largest deviation / peak requirement,0.4859%
+largest deviation / pi_max,0.6600%
+total production MPC,1791616
+total production BF,1791121
+J_BF,1627671
+J_MPC,1648978
+J ratio,1.0131
+sum E+ BF,1627671
+sum E+ MPC,1649473
+sum E+ BF / (Nm),0.1628
+sum E+ MPC / (Nm),0.1649
+sum E+ difference,21803
+sum E+ difference pct,1.3395%
+peak Ph BF,247949
+peak Ph MPC,248038
+peak Ph difference pct,0.0358%
+peak Ph day BF / MPC,35 / 35
+smoothing offset E* = delta (cs-ch)/(2 sqrt(cs ch)) [doses],495.00

@@ -1,0 +1,5 @@
+delay,noise,buffer_adaptive,buffer_fbs,reactive_W_g_b
+fixed,low,1.0,8.0,"W=3, g=4.0, b=4.0"
+fixed,high,2.0,4.0,"W=3, g=4.0, b=4.0"
+narrow,low,0.5,4.0,"W=3, g=2.0, b=4.0"
+narrow,high,2.0,4.0,"W=3, g=2.0, b=4.0"

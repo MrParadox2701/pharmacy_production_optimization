@@ -1,0 +1,23 @@
+config,parameter,value
+mpc,N,1000000.0
+mpc,R0,1.5
+mpc,n_i,3
+mpc,seed,100.0
+mpc,n_d,2
+mpc,rho,0.3
+mpc,m,10.0
+mpc,pi_max,75000.0
+mpc,s0,0.0
+mpc,T,60
+mpc,c_s,100.0
+mpc,c_h,1.0
+mpc,c_T,100.0
+mpc,w_avg,7
+mpc,Y,5
+mpc,tol,1.0
+mpc,check_k,True
+mpc,beta,0.5
+mpc,k = n_i - n_d,1
+mpc,kappa,2000.0
+mpc,delta_doses,100.0
+mpc,tol_dose_days,1.0

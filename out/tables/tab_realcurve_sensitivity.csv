@@ -1,0 +1,22 @@
+cap_over_past_peak,policy,unmet_median,stockout_days_median,hold_median
+0.85,hindsight plan,0.0001327,2,0.1183
+0.85,naive,0.7493,131,0.4089
+0.85,adaptive,0.3011,165,0.0132
+0.85,adaptive (tuned buffer),0.1505,78,0.1935
+0.85,forecast + base-stock,0.051,38,0.2534
+0.85,reactive (W=7),0.1517,157,0.02122
+0.85,reactive (tuned),0.01572,18,0.5025
+0.7,hindsight plan,0.0001615,2,0.223
+0.7,naive,0.7303,130,0.4599
+0.7,adaptive,0.5118,168,0.03037
+0.7,adaptive (tuned buffer),0.348,89,0.1762
+0.7,forecast + base-stock,0.2827,73,0.2077
+0.7,reactive (W=7),0.426,166,0.009242
+0.7,reactive (tuned),0.1648,60,0.3636
+0.6,hindsight plan,0.0001615,2,0.328
+0.6,naive,0.6979,94,0.8041
+0.6,adaptive,1.027,170,0.03423
+0.6,adaptive (tuned buffer),0.8434,118,0.1951
+0.6,forecast + base-stock,0.6783,107,0.148
+0.6,reactive (W=7),0.8319,188,0.00692
+0.6,reactive (tuned),0.6036,98,0.2316

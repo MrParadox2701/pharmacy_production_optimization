@@ -1,0 +1,5 @@
+config,parameter,value
+sweep,R0,1.5
+sweep,cap/peak,0.7361
+sweep,T,per scenario: day of 99.9% + n_d + 2
+sweep,c_s=c_T / c_h,100.0/1.0

@@ -1,0 +1,5 @@
+quantity,value
+horizon H used,25
+threshold ratio r* (smallest ratio with unmet <= 1 dose-day),32.688
+largest tested ratio without zero shortage,30
+smallest tested ratio with zero shortage,50

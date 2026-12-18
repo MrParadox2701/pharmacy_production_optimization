@@ -1,0 +1,67 @@
+quantity,value
+5.1 I1/N peak value,0.0340
+5.1 I1/N peak day,37
+5.1 S/N at day 60,0.4024
+5.1 R/N at day 60,0.5952
+5.1 peak m*Pr/(Nm),0.01019
+5.1 peak m*Pr/(Nm) day,40
+5.1 peak m*Pr (units),101882
+5.1 peak production (units/day),101882
+5.1 peak production day,37
+5.1 max stockout deficit,2.27e-13
+5.1 max excess,1.02e-10
+5.1 max |population conservation error|,5.82e-10
+5.1 total requirement over T=60 (units),1791121
+5.1 share of full-epidemic requirement inside T=60,0.9961
+5.2 cap=75000: cap,75000
+5.2 cap=75000: cap_over_peak,0.736142
+5.2 cap=75000: over_first,32
+5.2 cap=75000: over_last,41
+5.2 cap=75000: s_a,25
+5.2 cap=75000: pi_at_s_a,48318.9
+5.2 cap=75000: sat_first,26
+5.2 cap=75000: sat_last,41
+5.2 cap=75000: n_sat,16
+5.2 cap=75000: W,17
+5.2 cap=75000: H_min,19
+5.2 cap=75000: depart_from_free_day,25
+5.2 cap=75000: coincide_again_from,42
+5.2 cap=75000: peak_ph,247949
+5.2 cap=75000: peak_ph_day,35
+5.2 cap=75000: peak_ph_over_peak_prod,2.43368
+5.2 cap=75000: peak_ph_over_peak_mPr,2.43368
+5.2 cap=75000: peak_ph_share_total_req,0.138433
+5.2 cap=75000: ph_at_sat_start,18523.9
+5.2 cap=75000: drawn_down_to_demand_day,44
+5.2 cap=75000: bf_max_shortage,1.45519e-10
+5.2 cap=75000: trunc_peak_shortage,172949
+5.2 cap=75000: trunc_unmet_dose_days,3.67943e+06
+5.2 cap=75000: total_prod_bf,1.79112e+06
+5.2 cap=75000: total_req,1.79112e+06
+5.2 cap=75000: identity_err,2.94676e-10
+5.2 cap=50000: cap,50000
+5.2 cap=50000: cap_over_peak,0.490762
+5.2 cap=50000: over_first,29
+5.2 cap=50000: over_last,44
+5.2 cap=50000: s_a,14
+5.2 cap=50000: pi_at_s_a,48373.9
+5.2 cap=50000: sat_first,15
+5.2 cap=50000: sat_last,44
+5.2 cap=50000: n_sat,30
+5.2 cap=50000: W,31
+5.2 cap=50000: H_min,33
+5.2 cap=50000: depart_from_free_day,14
+5.2 cap=50000: coincide_again_from,45
+5.2 cap=50000: peak_ph,544629
+5.2 cap=50000: peak_ph_day,32
+5.2 cap=50000: peak_ph_over_peak_prod,5.34566
+5.2 cap=50000: peak_ph_over_peak_mPr,5.34566
+5.2 cap=50000: peak_ph_share_total_req,0.304072
+5.2 cap=50000: ph_at_sat_start,1991.14
+5.2 cap=50000: drawn_down_to_demand_day,47
+5.2 cap=50000: bf_max_shortage,7.63976e-11
+5.2 cap=50000: trunc_peak_shortage,494629
+5.2 cap=50000: trunc_unmet_dose_days,1.05578e+07
+5.2 cap=50000: total_prod_bf,1.79112e+06
+5.2 cap=50000: total_req,1.79112e+06
+5.2 cap=50000: identity_err,3.6016e-10
